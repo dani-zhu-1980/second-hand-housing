@@ -1,0 +1,30 @@
+#!/usr/bin/env sh
+# Git post-commit hook（MVP 阶段已禁用）
+#
+# 恢复方式: 删除 exit 0 行即可重新启用
+# 手动执行: node scripts/sync-docs.js
+
+exit 0
+
+# === 以下为原 hook 逻辑 ===
+
+LAST_MSG=$(git log -1 --format=%s 2>/dev/null)
+if echo "$LAST_MSG" | grep -q '\[auto\]'; then
+  echo "⏭ 上次提交已是自动同步，跳过文档同步"
+  exit 0
+fi
+
+echo ""
+echo "📄 正在同步文档..."
+
+node scripts/sync-docs.js
+
+if ! git diff --quiet docs/; then
+  echo ""
+  echo "📝 检测到文档变更，自动提交..."
+  git add docs/
+  git commit -m "docs: 同步文档更新 [auto]" --no-verify
+  echo "✅ 文档已同步并提交"
+else
+  echo "✅ 文档无需更新"
+fi

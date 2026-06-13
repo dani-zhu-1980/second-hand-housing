@@ -1,0 +1,4162 @@
+{
+  "houses": [
+    {
+      "id": 1,
+      "title": "龙湖嘉园 2室2厅",
+      "price": 777,
+      "unitPrice": 59709,
+      "district": "天河",
+      "bizCircle": "东圃",
+      "community": "龙湖嘉园",
+      "rooms": 2,
+      "halls": 2,
+      "area": 115,
+      "orientation": "西",
+      "floor": "高层",
+      "totalFloor": 15,
+      "year": 1998,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "带车位",
+        "拎包入住",
+        "精装修",
+        "花园洋房",
+        "低总价"
+      ],
+      "images": [
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "梁静",
+        "phone": "15820353414",
+        "avatar": "https://i.pravatar.cc/150?u=agent1",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "天河中医院",
+          "distance": "1.1km",
+          "icon": "🏥"
+        },
+        {
+          "type": "park",
+          "name": "东圃体育公园",
+          "distance": "924m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "8号线·东圃站",
+          "distance": "1344m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "东圃商场",
+          "distance": "382m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "东圃实验学校",
+          "distance": "944m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2,
+        "greenRate": "25%",
+        "propertyFee": "2.2元/㎡/月",
+        "buildingCount": 3,
+        "totalHouses": 2463
+      },
+      "tags": [
+        "学区",
+        "商圈",
+        "急售"
+      ],
+      "createdAt": "2026-05-24T16:08:53.306Z"
+    },
+    {
+      "id": 2,
+      "title": "碧桂花园 4室2厅",
+      "price": 346,
+      "unitPrice": 28385,
+      "district": "从化",
+      "bizCircle": "温泉",
+      "community": "碧桂花园",
+      "rooms": 4,
+      "halls": 2,
+      "area": 70,
+      "orientation": "东北",
+      "floor": "高层",
+      "totalFloor": 27,
+      "year": 2023,
+      "decoration": "简装",
+      "elevator": false,
+      "highlights": [
+        "精装修",
+        "近地铁",
+        "学区房",
+        "拎包入住"
+      ],
+      "images": [
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/2",
+      "agent": {
+        "name": "梁丽",
+        "phone": "15617311491",
+        "avatar": "https://i.pravatar.cc/150?u=agent2",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.5
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "从化人民医院",
+          "distance": "2.8km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "温泉中学",
+          "distance": "1390m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "9号线·温泉站",
+          "distance": "710m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "温泉百货",
+          "distance": "1935m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.1,
+        "greenRate": "25%",
+        "propertyFee": "3.1元/㎡/月",
+        "buildingCount": 3,
+        "totalHouses": 858
+      },
+      "tags": [
+        "商圈",
+        "公园旁"
+      ],
+      "createdAt": "2026-06-10T16:08:53.307Z"
+    },
+    {
+      "id": 3,
+      "title": "恒大府邸 5室1厅",
+      "price": 430,
+      "unitPrice": 54397,
+      "district": "花都",
+      "bizCircle": "广州北站",
+      "community": "恒大府邸",
+      "rooms": 5,
+      "halls": 1,
+      "area": 57,
+      "orientation": "东南",
+      "floor": "高层",
+      "totalFloor": 6,
+      "year": 2013,
+      "decoration": "简装",
+      "elevator": true,
+      "highlights": [
+        "满五唯一",
+        "电梯房",
+        "低总价",
+        "学区房",
+        "近地铁"
+      ],
+      "images": [
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "李洋",
+        "phone": "18099029309",
+        "avatar": "https://i.pravatar.cc/150?u=agent3",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "subway",
+          "name": "4号线·广州北站站",
+          "distance": "1112m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "广州北站中学",
+          "distance": "343m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "广州北站广场",
+          "distance": "1869m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "广州北站湿地公园",
+          "distance": "1032m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "花都中心医院",
+          "distance": "1.8km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.7,
+        "greenRate": "27%",
+        "propertyFee": "2.3元/㎡/月",
+        "buildingCount": 10,
+        "totalHouses": 2731
+      },
+      "tags": [
+        "医疗配套"
+      ],
+      "createdAt": "2026-05-21T16:08:53.307Z"
+    },
+    {
+      "id": 4,
+      "title": "越秀名都 5室2厅",
+      "price": 687,
+      "unitPrice": 69318,
+      "district": "白云",
+      "bizCircle": "白云大道",
+      "community": "越秀名都",
+      "rooms": 5,
+      "halls": 2,
+      "area": 118,
+      "orientation": "南北",
+      "floor": "中层",
+      "totalFloor": 29,
+      "year": 2014,
+      "decoration": "毛坯",
+      "elevator": false,
+      "highlights": [
+        "精装修",
+        "带车位",
+        "南北通透"
+      ],
+      "images": [
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/4",
+      "agent": {
+        "name": "黄芳",
+        "phone": "15575770052",
+        "avatar": "https://i.pravatar.cc/150?u=agent4",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "白云大道百货",
+          "distance": "392m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "7号线·白云大道站",
+          "distance": "357m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "白云大道中学",
+          "distance": "200m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "白云大道湿地公园",
+          "distance": "215m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "白云中心医院",
+          "distance": "2km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.9,
+        "greenRate": "44%",
+        "propertyFee": "3.2元/㎡/月",
+        "buildingCount": 8,
+        "totalHouses": 1609
+      },
+      "tags": [
+        "商圈",
+        "医疗配套",
+        "公园旁"
+      ],
+      "createdAt": "2026-05-25T16:08:53.307Z"
+    },
+    {
+      "id": 5,
+      "title": "时代名都 1室1厅",
+      "price": 676,
+      "unitPrice": 76761,
+      "district": "海珠",
+      "bizCircle": "滨江东",
+      "community": "时代名都",
+      "rooms": 1,
+      "halls": 1,
+      "area": 199,
+      "orientation": "西",
+      "floor": "低层",
+      "totalFloor": 24,
+      "year": 2016,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "低总价",
+        "南北通透",
+        "拎包入住"
+      ],
+      "images": [
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/5",
+      "agent": {
+        "name": "林浩",
+        "phone": "16968502175",
+        "avatar": "https://i.pravatar.cc/150?u=agent5",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "滨江东中学",
+          "distance": "647m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "滨江东购物中心",
+          "distance": "1230m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "1号线·滨江东站",
+          "distance": "475m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "滨江东体育公园",
+          "distance": "656m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "海珠中医院",
+          "distance": "1.2km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.7,
+        "greenRate": "29%",
+        "propertyFee": "3.6元/㎡/月",
+        "buildingCount": 4,
+        "totalHouses": 1544
+      },
+      "tags": [
+        "医疗配套"
+      ],
+      "createdAt": "2026-06-12T16:08:53.307Z"
+    },
+    {
+      "id": 6,
+      "title": "雅居乐府邸 4室2厅",
+      "price": 250,
+      "unitPrice": 38207,
+      "district": "黄埔",
+      "bizCircle": "长洲岛",
+      "community": "雅居乐府邸",
+      "rooms": 4,
+      "halls": 2,
+      "area": 191,
+      "orientation": "东南",
+      "floor": "中层",
+      "totalFloor": 8,
+      "year": 2015,
+      "decoration": "毛坯",
+      "elevator": false,
+      "highlights": [
+        "精装修",
+        "满五唯一",
+        "次新房",
+        "南北通透"
+      ],
+      "images": [
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "梁浩",
+        "phone": "14860383570",
+        "avatar": "https://i.pravatar.cc/150?u=agent6",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "长洲岛体育公园",
+          "distance": "474m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "广佛号线·长洲岛站",
+          "distance": "505m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "长洲岛广场",
+          "distance": "1134m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "长洲岛小学",
+          "distance": "1993m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "黄埔人民医院",
+          "distance": "0.6km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.5,
+        "greenRate": "37%",
+        "propertyFee": "4.3元/㎡/月",
+        "buildingCount": 13,
+        "totalHouses": 1917
+      },
+      "tags": [
+        "学区",
+        "公园旁",
+        "商圈"
+      ],
+      "createdAt": "2026-05-31T16:08:53.307Z"
+    },
+    {
+      "id": 7,
+      "title": "融创湾 4室2厅",
+      "price": 746,
+      "unitPrice": 29500,
+      "district": "从化",
+      "bizCircle": "街口",
+      "community": "融创湾",
+      "rooms": 4,
+      "halls": 2,
+      "area": 36,
+      "orientation": "北",
+      "floor": "低层",
+      "totalFloor": 31,
+      "year": 2021,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "精装修",
+        "满五唯一",
+        "次新房",
+        "江景房",
+        "电梯房"
+      ],
+      "images": [
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/7",
+      "agent": {
+        "name": "杨文",
+        "phone": "17268761133",
+        "avatar": "https://i.pravatar.cc/150?u=agent7",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "街口百货",
+          "distance": "1147m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "街口小学",
+          "distance": "504m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "街口体育公园",
+          "distance": "395m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "从化中医院",
+          "distance": "1.1km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.3,
+        "greenRate": "29%",
+        "propertyFee": "2.2元/㎡/月",
+        "buildingCount": 4,
+        "totalHouses": 1544
+      },
+      "tags": [
+        "公园旁",
+        "学区",
+        "新上"
+      ],
+      "createdAt": "2026-06-04T16:08:53.307Z"
+    },
+    {
+      "id": 8,
+      "title": "碧桂名都 1室2厅",
+      "price": 281,
+      "unitPrice": 39676,
+      "district": "南沙",
+      "bizCircle": "蕉门",
+      "community": "碧桂名都",
+      "rooms": 1,
+      "halls": 2,
+      "area": 49,
+      "orientation": "南北",
+      "floor": "低层",
+      "totalFloor": 23,
+      "year": 2002,
+      "decoration": "简装",
+      "elevator": false,
+      "highlights": [
+        "低总价",
+        "拎包入住",
+        "江景房"
+      ],
+      "images": [
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "张洋",
+        "phone": "15388937871",
+        "avatar": "https://i.pravatar.cc/150?u=agent8",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 5
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "南沙人民医院",
+          "distance": "0.8km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "1号线·蕉门站",
+          "distance": "255m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "蕉门实验学校",
+          "distance": "843m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "蕉门湿地公园",
+          "distance": "1127m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "蕉门百货",
+          "distance": "1954m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.3,
+        "greenRate": "33%",
+        "propertyFee": "3.6元/㎡/月",
+        "buildingCount": 9,
+        "totalHouses": 1648
+      },
+      "tags": [
+        "新上",
+        "医疗配套"
+      ],
+      "createdAt": "2026-06-13T16:08:53.307Z"
+    },
+    {
+      "id": 9,
+      "title": "绿城雅苑 3室1厅",
+      "price": 754,
+      "unitPrice": 60258,
+      "district": "白云",
+      "bizCircle": "白云大道",
+      "community": "绿城雅苑",
+      "rooms": 3,
+      "halls": 1,
+      "area": 178,
+      "orientation": "东南",
+      "floor": "中层",
+      "totalFloor": 17,
+      "year": 2022,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "学区房",
+        "核心地段",
+        "近地铁",
+        "带车位",
+        "南北通透"
+      ],
+      "images": [
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "王文",
+        "phone": "19938537124",
+        "avatar": "https://i.pravatar.cc/150?u=agent9",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.8
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "白云大道中学",
+          "distance": "1016m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "3号线·白云大道站",
+          "distance": "440m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "白云大道广场",
+          "distance": "812m",
+          "icon": "🛒"
+        },
+        {
+          "type": "hospital",
+          "name": "白云人民医院",
+          "distance": "2km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.8,
+        "greenRate": "45%",
+        "propertyFee": "4.7元/㎡/月",
+        "buildingCount": 7,
+        "totalHouses": 2204
+      },
+      "tags": [
+        "公园旁",
+        "商圈",
+        "近地铁"
+      ],
+      "createdAt": "2026-06-06T16:08:53.307Z"
+    },
+    {
+      "id": 10,
+      "title": "龙湖苑 5室1厅",
+      "price": 773,
+      "unitPrice": 50801,
+      "district": "南沙",
+      "bizCircle": "南沙湾",
+      "community": "龙湖苑",
+      "rooms": 5,
+      "halls": 1,
+      "area": 193,
+      "orientation": "西南",
+      "floor": "中层",
+      "totalFloor": 32,
+      "year": 2013,
+      "decoration": "毛坯",
+      "elevator": true,
+      "highlights": [
+        "学区房",
+        "江景房",
+        "花园洋房",
+        "精装修",
+        "带车位"
+      ],
+      "images": [
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "王明",
+        "phone": "17093986883",
+        "avatar": "https://i.pravatar.cc/150?u=agent10",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "南沙湾小学",
+          "distance": "161m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "5号线·南沙湾站",
+          "distance": "494m",
+          "icon": "🚇"
+        },
+        {
+          "type": "hospital",
+          "name": "南沙中心医院",
+          "distance": "1.3km",
+          "icon": "🏥"
+        },
+        {
+          "type": "park",
+          "name": "南沙湾公园",
+          "distance": "1438m",
+          "icon": "🌳"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.6,
+        "greenRate": "36%",
+        "propertyFee": "2.2元/㎡/月",
+        "buildingCount": 6,
+        "totalHouses": 2256
+      },
+      "tags": [
+        "学区",
+        "新上"
+      ],
+      "createdAt": "2026-05-25T16:08:53.307Z"
+    },
+    {
+      "id": 11,
+      "title": "中海嘉园 4室2厅",
+      "price": 462,
+      "unitPrice": 30431,
+      "district": "增城",
+      "bizCircle": "新塘",
+      "community": "中海嘉园",
+      "rooms": 4,
+      "halls": 2,
+      "area": 169,
+      "orientation": "南",
+      "floor": "高层",
+      "totalFloor": 13,
+      "year": 2007,
+      "decoration": "简装",
+      "elevator": true,
+      "highlights": [
+        "带车位",
+        "满五唯一",
+        "低密度"
+      ],
+      "images": [
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "何明",
+        "phone": "18897190048",
+        "avatar": "https://i.pravatar.cc/150?u=agent11",
+        "title": "金牌顾问",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "新塘公园",
+          "distance": "152m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "3号线·新塘站",
+          "distance": "1288m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "新塘购物中心",
+          "distance": "999m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "新塘小学",
+          "distance": "1624m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "增城人民医院",
+          "distance": "1.5km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.1,
+        "greenRate": "41%",
+        "propertyFee": "2.6元/㎡/月",
+        "buildingCount": 13,
+        "totalHouses": 2088
+      },
+      "tags": [
+        "近地铁"
+      ],
+      "createdAt": "2026-05-22T16:08:53.307Z"
+    },
+    {
+      "id": 12,
+      "title": "雅居乐家园 4室2厅",
+      "price": 558,
+      "unitPrice": 38262,
+      "district": "番禺",
+      "bizCircle": "南浦",
+      "community": "雅居乐家园",
+      "rooms": 4,
+      "halls": 2,
+      "area": 99,
+      "orientation": "西",
+      "floor": "低层",
+      "totalFloor": 8,
+      "year": 2005,
+      "decoration": "毛坯",
+      "elevator": true,
+      "highlights": [
+        "南北通透",
+        "核心地段",
+        "学区房"
+      ],
+      "images": [
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/12",
+      "agent": {
+        "name": "刘浩",
+        "phone": "17675246689",
+        "avatar": "https://i.pravatar.cc/150?u=agent12",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "番禺中心医院",
+          "distance": "2.6km",
+          "icon": "🏥"
+        },
+        {
+          "type": "mall",
+          "name": "南浦百货",
+          "distance": "1795m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "南浦湿地公园",
+          "distance": "1254m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "7号线·南浦站",
+          "distance": "1177m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.4,
+        "greenRate": "44%",
+        "propertyFee": "3.7元/㎡/月",
+        "buildingCount": 14,
+        "totalHouses": 2879
+      },
+      "tags": [
+        "学区"
+      ],
+      "createdAt": "2026-05-28T16:08:53.307Z"
+    },
+    {
+      "id": 13,
+      "title": "越秀公馆 4室1厅",
+      "price": 204,
+      "unitPrice": 62557,
+      "district": "增城",
+      "bizCircle": "新塘",
+      "community": "越秀公馆",
+      "rooms": 4,
+      "halls": 1,
+      "area": 30,
+      "orientation": "西南",
+      "floor": "高层",
+      "totalFloor": 15,
+      "year": 2008,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "江景房",
+        "电梯房",
+        "低密度",
+        "次新房",
+        "近地铁"
+      ],
+      "images": [
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "赵强",
+        "phone": "17311327206",
+        "avatar": "https://i.pravatar.cc/150?u=agent13",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "新塘广场",
+          "distance": "1250m",
+          "icon": "🛒"
+        },
+        {
+          "type": "hospital",
+          "name": "增城人民医院",
+          "distance": "1.3km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "4号线·新塘站",
+          "distance": "205m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "新塘公园",
+          "distance": "1000m",
+          "icon": "🌳"
+        },
+        {
+          "type": "school",
+          "name": "新塘中学",
+          "distance": "1299m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.7,
+        "greenRate": "43%",
+        "propertyFee": "4.4元/㎡/月",
+        "buildingCount": 14,
+        "totalHouses": 2335
+      },
+      "tags": [
+        "医疗配套"
+      ],
+      "createdAt": "2026-06-02T16:08:53.307Z"
+    },
+    {
+      "id": 14,
+      "title": "中海名都 5室2厅",
+      "price": 421,
+      "unitPrice": 23795,
+      "district": "番禺",
+      "bizCircle": "洛溪",
+      "community": "中海名都",
+      "rooms": 5,
+      "halls": 2,
+      "area": 148,
+      "orientation": "西南",
+      "floor": "高层",
+      "totalFloor": 12,
+      "year": 2010,
+      "decoration": "毛坯",
+      "elevator": true,
+      "highlights": [
+        "核心地段",
+        "低总价",
+        "花园洋房"
+      ],
+      "images": [
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "陈娜",
+        "phone": "17810157195",
+        "avatar": "https://i.pravatar.cc/150?u=agent14",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.8
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "番禺中心医院",
+          "distance": "1.2km",
+          "icon": "🏥"
+        },
+        {
+          "type": "park",
+          "name": "洛溪公园",
+          "distance": "393m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "3号线·洛溪站",
+          "distance": "534m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "洛溪小学",
+          "distance": "838m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.9,
+        "greenRate": "29%",
+        "propertyFee": "3.1元/㎡/月",
+        "buildingCount": 7,
+        "totalHouses": 2382
+      },
+      "tags": [
+        "公园旁"
+      ],
+      "createdAt": "2026-05-27T16:08:53.307Z"
+    },
+    {
+      "id": 15,
+      "title": "越秀雅苑 1室2厅",
+      "price": 324,
+      "unitPrice": 27465,
+      "district": "海珠",
+      "bizCircle": "滨江东",
+      "community": "越秀雅苑",
+      "rooms": 1,
+      "halls": 2,
+      "area": 76,
+      "orientation": "东南",
+      "floor": "高层",
+      "totalFloor": 32,
+      "year": 1995,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "电梯房",
+        "花园洋房",
+        "学区房",
+        "核心地段"
+      ],
+      "images": [
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "周丽",
+        "phone": "18046988267",
+        "avatar": "https://i.pravatar.cc/150?u=agent15",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "海珠中医院",
+          "distance": "1.9km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "滨江东小学",
+          "distance": "164m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "7号线·滨江东站",
+          "distance": "1359m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "滨江东商场",
+          "distance": "849m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "滨江东生态公园",
+          "distance": "1436m",
+          "icon": "🌳"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2,
+        "greenRate": "32%",
+        "propertyFee": "2.9元/㎡/月",
+        "buildingCount": 13,
+        "totalHouses": 1289
+      },
+      "tags": [
+        "急售"
+      ],
+      "createdAt": "2026-05-27T16:08:53.307Z"
+    },
+    {
+      "id": 16,
+      "title": "华润新天地 5室1厅",
+      "price": 338,
+      "unitPrice": 22012,
+      "district": "白云",
+      "bizCircle": "三元里",
+      "community": "华润新天地",
+      "rooms": 5,
+      "halls": 1,
+      "area": 89,
+      "orientation": "南北",
+      "floor": "高层",
+      "totalFloor": 25,
+      "year": 2019,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "核心地段",
+        "带车位",
+        "近地铁",
+        "南北通透",
+        "次新房"
+      ],
+      "images": [
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "梁磊",
+        "phone": "13975785564",
+        "avatar": "https://i.pravatar.cc/150?u=agent16",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 5
+      },
+      "nearby": [
+        {
+          "type": "subway",
+          "name": "APM号线·三元里站",
+          "distance": "1439m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "三元里体育公园",
+          "distance": "1018m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "白云中医院",
+          "distance": "2.9km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "三元里实验学校",
+          "distance": "1599m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "三元里广场",
+          "distance": "1084m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.8,
+        "greenRate": "37%",
+        "propertyFee": "3元/㎡/月",
+        "buildingCount": 8,
+        "totalHouses": 1852
+      },
+      "tags": [
+        "商圈",
+        "公园旁"
+      ],
+      "createdAt": "2026-05-21T16:08:53.307Z"
+    },
+    {
+      "id": 17,
+      "title": "融创新天地 1室1厅",
+      "price": 632,
+      "unitPrice": 62588,
+      "district": "花都",
+      "bizCircle": "广州北站",
+      "community": "融创新天地",
+      "rooms": 1,
+      "halls": 1,
+      "area": 106,
+      "orientation": "东南",
+      "floor": "中层",
+      "totalFloor": 22,
+      "year": 2017,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "低总价",
+        "花园洋房",
+        "满五唯一"
+      ],
+      "images": [
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "赵明",
+        "phone": "15794610961",
+        "avatar": "https://i.pravatar.cc/150?u=agent17",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.8
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "广州北站百货",
+          "distance": "1622m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "广州北站生态公园",
+          "distance": "582m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "APM号线·广州北站站",
+          "distance": "1007m",
+          "icon": "🚇"
+        },
+        {
+          "type": "hospital",
+          "name": "花都中医院",
+          "distance": "1.9km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "广州北站中学",
+          "distance": "1050m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.7,
+        "greenRate": "35%",
+        "propertyFee": "3.5元/㎡/月",
+        "buildingCount": 9,
+        "totalHouses": 2589
+      },
+      "tags": [
+        "公园旁",
+        "学区",
+        "医疗配套"
+      ],
+      "createdAt": "2026-06-08T16:08:53.307Z"
+    },
+    {
+      "id": 18,
+      "title": "星河花园 5室2厅",
+      "price": 304,
+      "unitPrice": 50926,
+      "district": "花都",
+      "bizCircle": "广州北站",
+      "community": "星河花园",
+      "rooms": 5,
+      "halls": 2,
+      "area": 128,
+      "orientation": "南",
+      "floor": "低层",
+      "totalFloor": 27,
+      "year": 2008,
+      "decoration": "毛坯",
+      "elevator": false,
+      "highlights": [
+        "花园洋房",
+        "拎包入住",
+        "南北通透"
+      ],
+      "images": [
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "周磊",
+        "phone": "13890435347",
+        "avatar": "https://i.pravatar.cc/150?u=agent18",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "广州北站湿地公园",
+          "distance": "258m",
+          "icon": "🌳"
+        },
+        {
+          "type": "school",
+          "name": "广州北站实验学校",
+          "distance": "556m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "广州北站百货",
+          "distance": "598m",
+          "icon": "🛒"
+        },
+        {
+          "type": "hospital",
+          "name": "花都人民医院",
+          "distance": "0.6km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "2号线·广州北站站",
+          "distance": "1172m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.7,
+        "greenRate": "29%",
+        "propertyFee": "3.9元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 1153
+      },
+      "tags": [
+        "学区",
+        "公园旁",
+        "商圈"
+      ],
+      "createdAt": "2026-05-23T16:08:53.307Z"
+    },
+    {
+      "id": 19,
+      "title": "恒大新天地 3室2厅",
+      "price": 128,
+      "unitPrice": 34716,
+      "district": "增城",
+      "bizCircle": "朱村",
+      "community": "恒大新天地",
+      "rooms": 3,
+      "halls": 2,
+      "area": 175,
+      "orientation": "西南",
+      "floor": "低层",
+      "totalFloor": 13,
+      "year": 2022,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "精装修",
+        "带车位",
+        "核心地段",
+        "拎包入住",
+        "近地铁"
+      ],
+      "images": [
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "梁静",
+        "phone": "17336438399",
+        "avatar": "https://i.pravatar.cc/150?u=agent19",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "增城人民医院",
+          "distance": "0.6km",
+          "icon": "🏥"
+        },
+        {
+          "type": "mall",
+          "name": "朱村百货",
+          "distance": "697m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "朱村生态公园",
+          "distance": "530m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "5号线·朱村站",
+          "distance": "217m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.8,
+        "greenRate": "37%",
+        "propertyFee": "3.7元/㎡/月",
+        "buildingCount": 15,
+        "totalHouses": 573
+      },
+      "tags": [
+        "近地铁"
+      ],
+      "createdAt": "2026-05-25T16:08:53.307Z"
+    },
+    {
+      "id": 20,
+      "title": "侨鑫府邸 4室2厅",
+      "price": 798,
+      "unitPrice": 75543,
+      "district": "从化",
+      "bizCircle": "温泉",
+      "community": "侨鑫府邸",
+      "rooms": 4,
+      "halls": 2,
+      "area": 67,
+      "orientation": "东",
+      "floor": "低层",
+      "totalFloor": 33,
+      "year": 2004,
+      "decoration": "毛坯",
+      "elevator": true,
+      "highlights": [
+        "电梯房",
+        "低密度",
+        "核心地段"
+      ],
+      "images": [
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/20",
+      "agent": {
+        "name": "何涛",
+        "phone": "13456805708",
+        "avatar": "https://i.pravatar.cc/150?u=agent20",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "从化人民医院",
+          "distance": "2.6km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "温泉中学",
+          "distance": "1525m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "温泉生态公园",
+          "distance": "1225m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "温泉百货",
+          "distance": "165m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.6,
+        "greenRate": "28%",
+        "propertyFee": "4元/㎡/月",
+        "buildingCount": 6,
+        "totalHouses": 2105
+      },
+      "tags": [
+        "商圈"
+      ],
+      "createdAt": "2026-06-10T16:08:53.307Z"
+    },
+    {
+      "id": 21,
+      "title": "碧桂新天地 1室1厅",
+      "price": 439,
+      "unitPrice": 77662,
+      "district": "番禺",
+      "bizCircle": "万博",
+      "community": "碧桂新天地",
+      "rooms": 1,
+      "halls": 1,
+      "area": 67,
+      "orientation": "北",
+      "floor": "低层",
+      "totalFloor": 18,
+      "year": 1995,
+      "decoration": "毛坯",
+      "elevator": false,
+      "highlights": [
+        "江景房",
+        "带车位",
+        "核心地段",
+        "学区房",
+        "满五唯一"
+      ],
+      "images": [
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "吴洋",
+        "phone": "18113588958",
+        "avatar": "https://i.pravatar.cc/150?u=agent21",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "万博公园",
+          "distance": "335m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "万博广场",
+          "distance": "1081m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "万博小学",
+          "distance": "1308m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "1号线·万博站",
+          "distance": "992m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3,
+        "greenRate": "30%",
+        "propertyFee": "4.6元/㎡/月",
+        "buildingCount": 8,
+        "totalHouses": 1801
+      },
+      "tags": [
+        "近地铁",
+        "学区"
+      ],
+      "createdAt": "2026-06-13T16:08:53.307Z"
+    },
+    {
+      "id": 22,
+      "title": "新世界府邸 4室2厅",
+      "price": 459,
+      "unitPrice": 51168,
+      "district": "增城",
+      "bizCircle": "新塘",
+      "community": "新世界府邸",
+      "rooms": 4,
+      "halls": 2,
+      "area": 158,
+      "orientation": "东北",
+      "floor": "高层",
+      "totalFloor": 23,
+      "year": 2016,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "花园洋房",
+        "次新房",
+        "江景房"
+      ],
+      "images": [
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "何涛",
+        "phone": "15411295937",
+        "avatar": "https://i.pravatar.cc/150?u=agent22",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.8
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "新塘商场",
+          "distance": "919m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "新塘小学",
+          "distance": "629m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "1号线·新塘站",
+          "distance": "414m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "新塘公园",
+          "distance": "246m",
+          "icon": "🌳"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.7,
+        "greenRate": "35%",
+        "propertyFee": "4.4元/㎡/月",
+        "buildingCount": 10,
+        "totalHouses": 668
+      },
+      "tags": [
+        "公园旁"
+      ],
+      "createdAt": "2026-05-27T16:08:53.307Z"
+    },
+    {
+      "id": 23,
+      "title": "恒大嘉园 4室2厅",
+      "price": 215,
+      "unitPrice": 27304,
+      "district": "花都",
+      "bizCircle": "花都湖",
+      "community": "恒大嘉园",
+      "rooms": 4,
+      "halls": 2,
+      "area": 106,
+      "orientation": "东南",
+      "floor": "中层",
+      "totalFloor": 27,
+      "year": 2004,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "核心地段",
+        "次新房",
+        "低密度",
+        "带车位",
+        "花园洋房"
+      ],
+      "images": [
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/23",
+      "agent": {
+        "name": "马杰",
+        "phone": "14175290957",
+        "avatar": "https://i.pravatar.cc/150?u=agent23",
+        "title": "金牌顾问",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "花都湖中学",
+          "distance": "1186m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "花都湖广场",
+          "distance": "755m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "8号线·花都湖站",
+          "distance": "592m",
+          "icon": "🚇"
+        },
+        {
+          "type": "hospital",
+          "name": "花都中医院",
+          "distance": "2.6km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.5,
+        "greenRate": "28%",
+        "propertyFee": "4元/㎡/月",
+        "buildingCount": 15,
+        "totalHouses": 2495
+      },
+      "tags": [
+        "学区"
+      ],
+      "createdAt": "2026-05-26T16:08:53.307Z"
+    },
+    {
+      "id": 24,
+      "title": "雅居乐苑 5室1厅",
+      "price": 530,
+      "unitPrice": 65055,
+      "district": "增城",
+      "bizCircle": "朱村",
+      "community": "雅居乐苑",
+      "rooms": 5,
+      "halls": 1,
+      "area": 139,
+      "orientation": "东北",
+      "floor": "高层",
+      "totalFloor": 23,
+      "year": 2009,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "带车位",
+        "拎包入住",
+        "满五唯一"
+      ],
+      "images": [
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "周洋",
+        "phone": "15703516751",
+        "avatar": "https://i.pravatar.cc/150?u=agent24",
+        "title": "金牌顾问",
+        "company": "贝壳找房",
+        "rating": 4.5
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "增城中心医院",
+          "distance": "2.6km",
+          "icon": "🏥"
+        },
+        {
+          "type": "park",
+          "name": "朱村体育公园",
+          "distance": "194m",
+          "icon": "🌳"
+        },
+        {
+          "type": "school",
+          "name": "朱村中学",
+          "distance": "1748m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "9号线·朱村站",
+          "distance": "1131m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "朱村广场",
+          "distance": "1795m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.6,
+        "greenRate": "27%",
+        "propertyFee": "3.6元/㎡/月",
+        "buildingCount": 7,
+        "totalHouses": 509
+      },
+      "tags": [
+        "新上",
+        "急售"
+      ],
+      "createdAt": "2026-05-31T16:08:53.307Z"
+    },
+    {
+      "id": 25,
+      "title": "保利名都 4室1厅",
+      "price": 180,
+      "unitPrice": 26899,
+      "district": "海珠",
+      "bizCircle": "江南西",
+      "community": "保利名都",
+      "rooms": 4,
+      "halls": 1,
+      "area": 51,
+      "orientation": "西南",
+      "floor": "中层",
+      "totalFloor": 21,
+      "year": 2014,
+      "decoration": "简装",
+      "elevator": true,
+      "highlights": [
+        "次新房",
+        "电梯房",
+        "花园洋房",
+        "带车位",
+        "近地铁"
+      ],
+      "images": [
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/25",
+      "agent": {
+        "name": "黄伟",
+        "phone": "16502174087",
+        "avatar": "https://i.pravatar.cc/150?u=agent25",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "海珠中医院",
+          "distance": "2.4km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "江南西中学",
+          "distance": "517m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "江南西湿地公园",
+          "distance": "884m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "7号线·江南西站",
+          "distance": "825m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "江南西购物中心",
+          "distance": "510m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.4,
+        "greenRate": "25%",
+        "propertyFee": "2.2元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 2756
+      },
+      "tags": [
+        "近地铁",
+        "商圈",
+        "急售"
+      ],
+      "createdAt": "2026-05-14T16:08:53.307Z"
+    },
+    {
+      "id": 26,
+      "title": "侨鑫花园 2室1厅",
+      "price": 297,
+      "unitPrice": 16072,
+      "district": "番禺",
+      "bizCircle": "南浦",
+      "community": "侨鑫花园",
+      "rooms": 2,
+      "halls": 1,
+      "area": 162,
+      "orientation": "西",
+      "floor": "低层",
+      "totalFloor": 18,
+      "year": 2022,
+      "decoration": "豪华装修",
+      "elevator": false,
+      "highlights": [
+        "近地铁",
+        "低总价",
+        "精装修",
+        "带车位"
+      ],
+      "images": [
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "周强",
+        "phone": "15809257709",
+        "avatar": "https://i.pravatar.cc/150?u=agent26",
+        "title": "金牌顾问",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "南浦中学",
+          "distance": "575m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "南浦购物中心",
+          "distance": "1481m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "南浦生态公园",
+          "distance": "409m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "番禺人民医院",
+          "distance": "0.6km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.9,
+        "greenRate": "28%",
+        "propertyFee": "3.4元/㎡/月",
+        "buildingCount": 14,
+        "totalHouses": 1447
+      },
+      "tags": [
+        "商圈"
+      ],
+      "createdAt": "2026-06-02T16:08:53.307Z"
+    },
+    {
+      "id": 27,
+      "title": "越秀嘉园 1室1厅",
+      "price": 285,
+      "unitPrice": 73247,
+      "district": "南沙",
+      "bizCircle": "金洲",
+      "community": "越秀嘉园",
+      "rooms": 1,
+      "halls": 1,
+      "area": 159,
+      "orientation": "东北",
+      "floor": "高层",
+      "totalFloor": 26,
+      "year": 1998,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "南北通透",
+        "低密度",
+        "低总价"
+      ],
+      "images": [
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "马伟",
+        "phone": "15200482838",
+        "avatar": "https://i.pravatar.cc/150?u=agent27",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "金洲百货",
+          "distance": "460m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "金洲小学",
+          "distance": "729m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "8号线·金洲站",
+          "distance": "1109m",
+          "icon": "🚇"
+        },
+        {
+          "type": "hospital",
+          "name": "南沙中心医院",
+          "distance": "2.1km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.4,
+        "greenRate": "33%",
+        "propertyFee": "2.1元/㎡/月",
+        "buildingCount": 13,
+        "totalHouses": 1503
+      },
+      "tags": [
+        "近地铁"
+      ],
+      "createdAt": "2026-05-23T16:08:53.307Z"
+    },
+    {
+      "id": 28,
+      "title": "绿城新天地 4室1厅",
+      "price": 589,
+      "unitPrice": 74067,
+      "district": "海珠",
+      "bizCircle": "广州塔",
+      "community": "绿城新天地",
+      "rooms": 4,
+      "halls": 1,
+      "area": 126,
+      "orientation": "南",
+      "floor": "中层",
+      "totalFloor": 21,
+      "year": 2015,
+      "decoration": "简装",
+      "elevator": true,
+      "highlights": [
+        "拎包入住",
+        "精装修",
+        "次新房"
+      ],
+      "images": [
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "黄丽",
+        "phone": "13143113186",
+        "avatar": "https://i.pravatar.cc/150?u=agent28",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "广州塔中学",
+          "distance": "273m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "广州塔湿地公园",
+          "distance": "81m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "广州塔购物中心",
+          "distance": "709m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "9号线·广州塔站",
+          "distance": "1239m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.8,
+        "greenRate": "43%",
+        "propertyFee": "2.5元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 2607
+      },
+      "tags": [
+        "公园旁",
+        "近地铁"
+      ],
+      "createdAt": "2026-06-01T16:08:53.307Z"
+    },
+    {
+      "id": 29,
+      "title": "绿城府邸 4室2厅",
+      "price": 179,
+      "unitPrice": 74329,
+      "district": "番禺",
+      "bizCircle": "南浦",
+      "community": "绿城府邸",
+      "rooms": 4,
+      "halls": 2,
+      "area": 80,
+      "orientation": "北",
+      "floor": "中层",
+      "totalFloor": 7,
+      "year": 2020,
+      "decoration": "简装",
+      "elevator": false,
+      "highlights": [
+        "带车位",
+        "江景房",
+        "电梯房"
+      ],
+      "images": [
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "杨文",
+        "phone": "17252967140",
+        "avatar": "https://i.pravatar.cc/150?u=agent29",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.5
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "南浦公园",
+          "distance": "242m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "南浦购物中心",
+          "distance": "132m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "2号线·南浦站",
+          "distance": "1027m",
+          "icon": "🚇"
+        },
+        {
+          "type": "hospital",
+          "name": "番禺人民医院",
+          "distance": "2.7km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "南浦实验学校",
+          "distance": "833m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.7,
+        "greenRate": "43%",
+        "propertyFee": "4.9元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 2610
+      },
+      "tags": [
+        "近地铁"
+      ],
+      "createdAt": "2026-05-18T16:08:53.307Z"
+    },
+    {
+      "id": 30,
+      "title": "越秀新天地 2室2厅",
+      "price": 298,
+      "unitPrice": 64288,
+      "district": "天河",
+      "bizCircle": "体育西",
+      "community": "越秀新天地",
+      "rooms": 2,
+      "halls": 2,
+      "area": 144,
+      "orientation": "南北",
+      "floor": "低层",
+      "totalFloor": 20,
+      "year": 2003,
+      "decoration": "简装",
+      "elevator": false,
+      "highlights": [
+        "低总价",
+        "核心地段",
+        "满五唯一",
+        "拎包入住",
+        "学区房"
+      ],
+      "images": [
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/30",
+      "agent": {
+        "name": "马芳",
+        "phone": "19194437732",
+        "avatar": "https://i.pravatar.cc/150?u=agent30",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.8
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "体育西小学",
+          "distance": "1548m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "体育西生态公园",
+          "distance": "709m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "天河中医院",
+          "distance": "1.8km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "广佛号线·体育西站",
+          "distance": "177m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.7,
+        "greenRate": "43%",
+        "propertyFee": "4.6元/㎡/月",
+        "buildingCount": 6,
+        "totalHouses": 1961
+      },
+      "tags": [
+        "商圈",
+        "公园旁",
+        "医疗配套"
+      ],
+      "createdAt": "2026-06-12T16:08:53.307Z"
+    },
+    {
+      "id": 31,
+      "title": "碧桂府邸 5室2厅",
+      "price": 380,
+      "unitPrice": 75046,
+      "district": "黄埔",
+      "bizCircle": "鱼珠",
+      "community": "碧桂府邸",
+      "rooms": 5,
+      "halls": 2,
+      "area": 42,
+      "orientation": "西",
+      "floor": "低层",
+      "totalFloor": 19,
+      "year": 2004,
+      "decoration": "简装",
+      "elevator": false,
+      "highlights": [
+        "满五唯一",
+        "核心地段",
+        "电梯房"
+      ],
+      "images": [
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "张强",
+        "phone": "19892608036",
+        "avatar": "https://i.pravatar.cc/150?u=agent31",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "鱼珠公园",
+          "distance": "532m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "8号线·鱼珠站",
+          "distance": "1319m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "鱼珠百货",
+          "distance": "565m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "鱼珠实验学校",
+          "distance": "1821m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.8,
+        "greenRate": "32%",
+        "propertyFee": "4.1元/㎡/月",
+        "buildingCount": 13,
+        "totalHouses": 2336
+      },
+      "tags": [
+        "商圈",
+        "新上"
+      ],
+      "createdAt": "2026-05-22T16:08:53.307Z"
+    },
+    {
+      "id": 32,
+      "title": "恒大湾 2室2厅",
+      "price": 332,
+      "unitPrice": 76994,
+      "district": "黄埔",
+      "bizCircle": "鱼珠",
+      "community": "恒大湾",
+      "rooms": 2,
+      "halls": 2,
+      "area": 92,
+      "orientation": "东南",
+      "floor": "高层",
+      "totalFloor": 22,
+      "year": 2008,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "江景房",
+        "拎包入住",
+        "近地铁",
+        "低总价"
+      ],
+      "images": [
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "郑杰",
+        "phone": "16777407809",
+        "avatar": "https://i.pravatar.cc/150?u=agent32",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "鱼珠生态公园",
+          "distance": "931m",
+          "icon": "🌳"
+        },
+        {
+          "type": "subway",
+          "name": "4号线·鱼珠站",
+          "distance": "1310m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "鱼珠小学",
+          "distance": "1615m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "黄埔中医院",
+          "distance": "0.8km",
+          "icon": "🏥"
+        },
+        {
+          "type": "mall",
+          "name": "鱼珠百货",
+          "distance": "452m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.8,
+        "greenRate": "44%",
+        "propertyFee": "4.9元/㎡/月",
+        "buildingCount": 10,
+        "totalHouses": 986
+      },
+      "tags": [
+        "商圈",
+        "医疗配套"
+      ],
+      "createdAt": "2026-05-20T16:08:53.307Z"
+    },
+    {
+      "id": 33,
+      "title": "星河华府 5室1厅",
+      "price": 291,
+      "unitPrice": 20232,
+      "district": "增城",
+      "bizCircle": "新塘",
+      "community": "星河华府",
+      "rooms": 5,
+      "halls": 1,
+      "area": 44,
+      "orientation": "南",
+      "floor": "中层",
+      "totalFloor": 11,
+      "year": 2015,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "带车位",
+        "江景房",
+        "拎包入住",
+        "近地铁"
+      ],
+      "images": [
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "李娜",
+        "phone": "13003659592",
+        "avatar": "https://i.pravatar.cc/150?u=agent33",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "subway",
+          "name": "APM号线·新塘站",
+          "distance": "273m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "新塘中学",
+          "distance": "1064m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "新塘百货",
+          "distance": "675m",
+          "icon": "🛒"
+        },
+        {
+          "type": "hospital",
+          "name": "增城中医院",
+          "distance": "0.9km",
+          "icon": "🏥"
+        },
+        {
+          "type": "park",
+          "name": "新塘生态公园",
+          "distance": "562m",
+          "icon": "🌳"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.7,
+        "greenRate": "29%",
+        "propertyFee": "4.7元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 630
+      },
+      "tags": [
+        "学区",
+        "商圈"
+      ],
+      "createdAt": "2026-06-13T16:08:53.307Z"
+    },
+    {
+      "id": 34,
+      "title": "碧桂花园 3室1厅",
+      "price": 189,
+      "unitPrice": 38565,
+      "district": "荔湾",
+      "bizCircle": "龙津路",
+      "community": "碧桂花园",
+      "rooms": 3,
+      "halls": 1,
+      "area": 85,
+      "orientation": "南北",
+      "floor": "高层",
+      "totalFloor": 15,
+      "year": 2016,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "拎包入住",
+        "满五唯一",
+        "江景房",
+        "低密度"
+      ],
+      "images": [
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "陈文",
+        "phone": "15809729227",
+        "avatar": "https://i.pravatar.cc/150?u=agent34",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "龙津路生态公园",
+          "distance": "1370m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "龙津路购物中心",
+          "distance": "1506m",
+          "icon": "🛒"
+        },
+        {
+          "type": "hospital",
+          "name": "荔湾人民医院",
+          "distance": "1.2km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "6号线·龙津路站",
+          "distance": "167m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "龙津路小学",
+          "distance": "964m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.4,
+        "greenRate": "27%",
+        "propertyFee": "4.4元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 765
+      },
+      "tags": [
+        "商圈"
+      ],
+      "createdAt": "2026-06-02T16:08:53.307Z"
+    },
+    {
+      "id": 35,
+      "title": "雅居乐苑 4室2厅",
+      "price": 285,
+      "unitPrice": 28175,
+      "district": "增城",
+      "bizCircle": "朱村",
+      "community": "雅居乐苑",
+      "rooms": 4,
+      "halls": 2,
+      "area": 38,
+      "orientation": "东北",
+      "floor": "高层",
+      "totalFloor": 6,
+      "year": 2004,
+      "decoration": "毛坯",
+      "elevator": true,
+      "highlights": [
+        "南北通透",
+        "拎包入住",
+        "低总价"
+      ],
+      "images": [
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "何娜",
+        "phone": "18649766258",
+        "avatar": "https://i.pravatar.cc/150?u=agent35",
+        "title": "金牌顾问",
+        "company": "贝壳找房",
+        "rating": 5
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "朱村中学",
+          "distance": "1106m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "增城中医院",
+          "distance": "1.8km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "8号线·朱村站",
+          "distance": "776m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "朱村湿地公园",
+          "distance": "550m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "朱村购物中心",
+          "distance": "1106m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.7,
+        "greenRate": "45%",
+        "propertyFee": "2.3元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 1996
+      },
+      "tags": [
+        "医疗配套",
+        "新上",
+        "公园旁"
+      ],
+      "createdAt": "2026-05-23T16:08:53.307Z"
+    },
+    {
+      "id": 36,
+      "title": "华润家园 2室2厅",
+      "price": 419,
+      "unitPrice": 54969,
+      "district": "从化",
+      "bizCircle": "温泉",
+      "community": "华润家园",
+      "rooms": 2,
+      "halls": 2,
+      "area": 159,
+      "orientation": "东",
+      "floor": "高层",
+      "totalFloor": 12,
+      "year": 2014,
+      "decoration": "毛坯",
+      "elevator": true,
+      "highlights": [
+        "花园洋房",
+        "江景房",
+        "学区房",
+        "拎包入住",
+        "次新房"
+      ],
+      "images": [
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "林芳",
+        "phone": "16506219634",
+        "avatar": "https://i.pravatar.cc/150?u=agent36",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "温泉湿地公园",
+          "distance": "1357m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "温泉商场",
+          "distance": "1198m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "7号线·温泉站",
+          "distance": "579m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "温泉中学",
+          "distance": "836m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "从化中医院",
+          "distance": "2.5km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.5,
+        "greenRate": "44%",
+        "propertyFee": "4.9元/㎡/月",
+        "buildingCount": 4,
+        "totalHouses": 552
+      },
+      "tags": [
+        "近地铁",
+        "新上"
+      ],
+      "createdAt": "2026-06-07T16:08:53.307Z"
+    },
+    {
+      "id": 37,
+      "title": "时代家园 1室1厅",
+      "price": 458,
+      "unitPrice": 55967,
+      "district": "花都",
+      "bizCircle": "花都湖",
+      "community": "时代家园",
+      "rooms": 1,
+      "halls": 1,
+      "area": 196,
+      "orientation": "东南",
+      "floor": "高层",
+      "totalFloor": 26,
+      "year": 1996,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "电梯房",
+        "拎包入住",
+        "南北通透",
+        "花园洋房",
+        "精装修"
+      ],
+      "images": [
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "黄磊",
+        "phone": "18882226312",
+        "avatar": "https://i.pravatar.cc/150?u=agent37",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "花都湖购物中心",
+          "distance": "1765m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "8号线·花都湖站",
+          "distance": "1013m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "花都湖中学",
+          "distance": "1653m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "花都湖湿地公园",
+          "distance": "789m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "花都人民医院",
+          "distance": "1.8km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.6,
+        "greenRate": "44%",
+        "propertyFee": "2.2元/㎡/月",
+        "buildingCount": 9,
+        "totalHouses": 2544
+      },
+      "tags": [
+        "商圈"
+      ],
+      "createdAt": "2026-06-07T16:08:53.307Z"
+    },
+    {
+      "id": 38,
+      "title": "华润苑 3室1厅",
+      "price": 252,
+      "unitPrice": 39529,
+      "district": "越秀",
+      "bizCircle": "北京路",
+      "community": "华润苑",
+      "rooms": 3,
+      "halls": 1,
+      "area": 53,
+      "orientation": "南",
+      "floor": "中层",
+      "totalFloor": 7,
+      "year": 1997,
+      "decoration": "简装",
+      "elevator": false,
+      "highlights": [
+        "核心地段",
+        "精装修",
+        "次新房"
+      ],
+      "images": [
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "梁丽",
+        "phone": "17534946140",
+        "avatar": "https://i.pravatar.cc/150?u=agent38",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 5
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "北京路体育公园",
+          "distance": "584m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "越秀中医院",
+          "distance": "2.1km",
+          "icon": "🏥"
+        },
+        {
+          "type": "mall",
+          "name": "北京路百货",
+          "distance": "1571m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "北京路实验学校",
+          "distance": "1122m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "9号线·北京路站",
+          "distance": "100m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.3,
+        "greenRate": "41%",
+        "propertyFee": "2.1元/㎡/月",
+        "buildingCount": 5,
+        "totalHouses": 2225
+      },
+      "tags": [
+        "医疗配套"
+      ],
+      "createdAt": "2026-06-01T16:08:53.308Z"
+    },
+    {
+      "id": 39,
+      "title": "侨鑫名都 1室1厅",
+      "price": 752,
+      "unitPrice": 32073,
+      "district": "黄埔",
+      "bizCircle": "鱼珠",
+      "community": "侨鑫名都",
+      "rooms": 1,
+      "halls": 1,
+      "area": 32,
+      "orientation": "南北",
+      "floor": "中层",
+      "totalFloor": 18,
+      "year": 2000,
+      "decoration": "简装",
+      "elevator": true,
+      "highlights": [
+        "核心地段",
+        "次新房",
+        "带车位",
+        "精装修",
+        "满五唯一"
+      ],
+      "images": [
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "刘强",
+        "phone": "14137064182",
+        "avatar": "https://i.pravatar.cc/150?u=agent39",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "鱼珠中学",
+          "distance": "1860m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "鱼珠购物中心",
+          "distance": "1212m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "鱼珠生态公园",
+          "distance": "598m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "黄埔中心医院",
+          "distance": "1km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "6号线·鱼珠站",
+          "distance": "1394m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.1,
+        "greenRate": "32%",
+        "propertyFee": "3.5元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 1711
+      },
+      "tags": [
+        "急售",
+        "公园旁",
+        "商圈"
+      ],
+      "createdAt": "2026-05-31T16:08:53.308Z"
+    },
+    {
+      "id": 40,
+      "title": "绿城名都 2室1厅",
+      "price": 140,
+      "unitPrice": 19772,
+      "district": "荔湾",
+      "bizCircle": "陈家祠",
+      "community": "绿城名都",
+      "rooms": 2,
+      "halls": 1,
+      "area": 110,
+      "orientation": "北",
+      "floor": "低层",
+      "totalFloor": 14,
+      "year": 2021,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "带车位",
+        "精装修",
+        "拎包入住"
+      ],
+      "images": [
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "周勇",
+        "phone": "19769023856",
+        "avatar": "https://i.pravatar.cc/150?u=agent40",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "subway",
+          "name": "8号线·陈家祠站",
+          "distance": "764m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "陈家祠广场",
+          "distance": "411m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "陈家祠生态公园",
+          "distance": "387m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "荔湾中医院",
+          "distance": "1.3km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.7,
+        "greenRate": "44%",
+        "propertyFee": "3.7元/㎡/月",
+        "buildingCount": 12,
+        "totalHouses": 506
+      },
+      "tags": [
+        "商圈"
+      ],
+      "createdAt": "2026-06-08T16:08:53.308Z"
+    },
+    {
+      "id": 41,
+      "title": "新世界苑 1室1厅",
+      "price": 141,
+      "unitPrice": 27831,
+      "district": "黄埔",
+      "bizCircle": "科学城",
+      "community": "新世界苑",
+      "rooms": 1,
+      "halls": 1,
+      "area": 70,
+      "orientation": "东",
+      "floor": "高层",
+      "totalFloor": 32,
+      "year": 2004,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "低总价",
+        "核心地段",
+        "江景房",
+        "精装修"
+      ],
+      "images": [
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "张强",
+        "phone": "18421664553",
+        "avatar": "https://i.pravatar.cc/150?u=agent41",
+        "title": "金牌顾问",
+        "company": "贝壳找房",
+        "rating": 4.6
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "黄埔中医院",
+          "distance": "2.1km",
+          "icon": "🏥"
+        },
+        {
+          "type": "mall",
+          "name": "科学城商场",
+          "distance": "1659m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "广佛号线·科学城站",
+          "distance": "1427m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "科学城体育公园",
+          "distance": "819m",
+          "icon": "🌳"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 1.8,
+        "greenRate": "35%",
+        "propertyFee": "2.2元/㎡/月",
+        "buildingCount": 11,
+        "totalHouses": 2018
+      },
+      "tags": [
+        "新上"
+      ],
+      "createdAt": "2026-05-26T16:08:53.308Z"
+    },
+    {
+      "id": 42,
+      "title": "保利华府 4室2厅",
+      "price": 231,
+      "unitPrice": 43094,
+      "district": "越秀",
+      "bizCircle": "二沙岛",
+      "community": "保利华府",
+      "rooms": 4,
+      "halls": 2,
+      "area": 197,
+      "orientation": "西",
+      "floor": "低层",
+      "totalFloor": 16,
+      "year": 2022,
+      "decoration": "豪华装修",
+      "elevator": false,
+      "highlights": [
+        "带车位",
+        "满五唯一",
+        "花园洋房"
+      ],
+      "images": [
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/42",
+      "agent": {
+        "name": "黄静",
+        "phone": "14557256148",
+        "avatar": "https://i.pravatar.cc/150?u=agent42",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "二沙岛广场",
+          "distance": "1311m",
+          "icon": "🛒"
+        },
+        {
+          "type": "subway",
+          "name": "9号线·二沙岛站",
+          "distance": "295m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "二沙岛实验学校",
+          "distance": "283m",
+          "icon": "🏫"
+        },
+        {
+          "type": "park",
+          "name": "二沙岛公园",
+          "distance": "699m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "越秀中心医院",
+          "distance": "1.2km",
+          "icon": "🏥"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4,
+        "greenRate": "27%",
+        "propertyFee": "2.6元/㎡/月",
+        "buildingCount": 5,
+        "totalHouses": 2187
+      },
+      "tags": [
+        "急售",
+        "公园旁",
+        "新上"
+      ],
+      "createdAt": "2026-06-13T16:08:53.308Z"
+    },
+    {
+      "id": 43,
+      "title": "星河雅苑 1室1厅",
+      "price": 220,
+      "unitPrice": 30706,
+      "district": "番禺",
+      "bizCircle": "南浦",
+      "community": "星河雅苑",
+      "rooms": 1,
+      "halls": 1,
+      "area": 93,
+      "orientation": "北",
+      "floor": "中层",
+      "totalFloor": 20,
+      "year": 1997,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "低总价",
+        "拎包入住",
+        "电梯房"
+      ],
+      "images": [
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "黄磊",
+        "phone": "15172102320",
+        "avatar": "https://i.pravatar.cc/150?u=agent43",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "subway",
+          "name": "APM号线·南浦站",
+          "distance": "200m",
+          "icon": "🚇"
+        },
+        {
+          "type": "school",
+          "name": "南浦实验学校",
+          "distance": "832m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "番禺中医院",
+          "distance": "1.6km",
+          "icon": "🏥"
+        },
+        {
+          "type": "park",
+          "name": "南浦生态公园",
+          "distance": "416m",
+          "icon": "🌳"
+        },
+        {
+          "type": "mall",
+          "name": "南浦商场",
+          "distance": "1249m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.1,
+        "greenRate": "41%",
+        "propertyFee": "2.2元/㎡/月",
+        "buildingCount": 13,
+        "totalHouses": 2794
+      },
+      "tags": [
+        "近地铁",
+        "医疗配套"
+      ],
+      "createdAt": "2026-05-19T16:08:53.308Z"
+    },
+    {
+      "id": 44,
+      "title": "时代城 5室2厅",
+      "price": 401,
+      "unitPrice": 68013,
+      "district": "黄埔",
+      "bizCircle": "科学城",
+      "community": "时代城",
+      "rooms": 5,
+      "halls": 2,
+      "area": 141,
+      "orientation": "南",
+      "floor": "中层",
+      "totalFloor": 9,
+      "year": 2016,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "次新房",
+        "学区房",
+        "带车位"
+      ],
+      "images": [
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "郑杰",
+        "phone": "17084242641",
+        "avatar": "https://i.pravatar.cc/150?u=agent44",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.8
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "黄埔人民医院",
+          "distance": "0.6km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "7号线·科学城站",
+          "distance": "1442m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "科学城商场",
+          "distance": "733m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "科学城中学",
+          "distance": "382m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.6,
+        "greenRate": "32%",
+        "propertyFee": "2.8元/㎡/月",
+        "buildingCount": 8,
+        "totalHouses": 1524
+      },
+      "tags": [
+        "急售"
+      ],
+      "createdAt": "2026-06-09T16:08:53.308Z"
+    },
+    {
+      "id": 45,
+      "title": "中海湾 4室2厅",
+      "price": 359,
+      "unitPrice": 52429,
+      "district": "增城",
+      "bizCircle": "朱村",
+      "community": "中海湾",
+      "rooms": 4,
+      "halls": 2,
+      "area": 96,
+      "orientation": "西南",
+      "floor": "低层",
+      "totalFloor": 9,
+      "year": 2018,
+      "decoration": "豪华装修",
+      "elevator": true,
+      "highlights": [
+        "电梯房",
+        "拎包入住",
+        "江景房",
+        "低密度",
+        "花园洋房"
+      ],
+      "images": [
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/45",
+      "agent": {
+        "name": "郑磊",
+        "phone": "16304306965",
+        "avatar": "https://i.pravatar.cc/150?u=agent45",
+        "title": "金牌顾问",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "subway",
+          "name": "9号线·朱村站",
+          "distance": "309m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "朱村湿地公园",
+          "distance": "1075m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "增城中心医院",
+          "distance": "1.4km",
+          "icon": "🏥"
+        },
+        {
+          "type": "school",
+          "name": "朱村中学",
+          "distance": "806m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "朱村广场",
+          "distance": "1524m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.6,
+        "greenRate": "44%",
+        "propertyFee": "2.8元/㎡/月",
+        "buildingCount": 9,
+        "totalHouses": 2359
+      },
+      "tags": [
+        "新上"
+      ],
+      "createdAt": "2026-05-17T16:08:53.308Z"
+    },
+    {
+      "id": 46,
+      "title": "恒大半岛 4室2厅",
+      "price": 734,
+      "unitPrice": 48357,
+      "district": "增城",
+      "bizCircle": "朱村",
+      "community": "恒大半岛",
+      "rooms": 4,
+      "halls": 2,
+      "area": 109,
+      "orientation": "东",
+      "floor": "低层",
+      "totalFloor": 23,
+      "year": 2015,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "次新房",
+        "拎包入住",
+        "满五唯一"
+      ],
+      "images": [
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "林洋",
+        "phone": "15908727057",
+        "avatar": "https://i.pravatar.cc/150?u=agent46",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "mall",
+          "name": "朱村购物中心",
+          "distance": "1593m",
+          "icon": "🛒"
+        },
+        {
+          "type": "hospital",
+          "name": "增城人民医院",
+          "distance": "0.7km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "6号线·朱村站",
+          "distance": "1099m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "朱村体育公园",
+          "distance": "1499m",
+          "icon": "🌳"
+        },
+        {
+          "type": "school",
+          "name": "朱村小学",
+          "distance": "184m",
+          "icon": "🏫"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.1,
+        "greenRate": "40%",
+        "propertyFee": "4.5元/㎡/月",
+        "buildingCount": 15,
+        "totalHouses": 1225
+      },
+      "tags": [
+        "急售"
+      ],
+      "createdAt": "2026-05-27T16:08:53.308Z"
+    },
+    {
+      "id": 47,
+      "title": "侨鑫雅苑 4室1厅",
+      "price": 544,
+      "unitPrice": 57637,
+      "district": "荔湾",
+      "bizCircle": "中山八",
+      "community": "侨鑫雅苑",
+      "rooms": 4,
+      "halls": 1,
+      "area": 78,
+      "orientation": "北",
+      "floor": "高层",
+      "totalFloor": 27,
+      "year": 2018,
+      "decoration": "精装修",
+      "elevator": false,
+      "highlights": [
+        "电梯房",
+        "低总价",
+        "低密度",
+        "带车位",
+        "核心地段"
+      ],
+      "images": [
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "王芳",
+        "phone": "13954438550",
+        "avatar": "https://i.pravatar.cc/150?u=agent47",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "中山八小学",
+          "distance": "1011m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "荔湾中医院",
+          "distance": "2.7km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "7号线·中山八站",
+          "distance": "1024m",
+          "icon": "🚇"
+        },
+        {
+          "type": "mall",
+          "name": "中山八百货",
+          "distance": "517m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "中山八湿地公园",
+          "distance": "1296m",
+          "icon": "🌳"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 2.4,
+        "greenRate": "36%",
+        "propertyFee": "4.8元/㎡/月",
+        "buildingCount": 3,
+        "totalHouses": 2634
+      },
+      "tags": [
+        "商圈",
+        "新上"
+      ],
+      "createdAt": "2026-06-10T16:08:53.308Z"
+    },
+    {
+      "id": 48,
+      "title": "星河公馆 1室1厅",
+      "price": 759,
+      "unitPrice": 53816,
+      "district": "白云",
+      "bizCircle": "白云大道",
+      "community": "星河公馆",
+      "rooms": 1,
+      "halls": 1,
+      "area": 171,
+      "orientation": "南",
+      "floor": "低层",
+      "totalFloor": 19,
+      "year": 1997,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "拎包入住",
+        "近地铁",
+        "低总价",
+        "南北通透",
+        "精装修"
+      ],
+      "images": [
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png",
+        "/images/houses/exterior-2.png",
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "林娜",
+        "phone": "17602727928",
+        "avatar": "https://i.pravatar.cc/150?u=agent48",
+        "title": "销售经理",
+        "company": "贝壳找房",
+        "rating": 4.7
+      },
+      "nearby": [
+        {
+          "type": "park",
+          "name": "白云大道体育公园",
+          "distance": "581m",
+          "icon": "🌳"
+        },
+        {
+          "type": "school",
+          "name": "白云大道中学",
+          "distance": "727m",
+          "icon": "🏫"
+        },
+        {
+          "type": "hospital",
+          "name": "白云中心医院",
+          "distance": "2.8km",
+          "icon": "🏥"
+        },
+        {
+          "type": "mall",
+          "name": "白云大道百货",
+          "distance": "840m",
+          "icon": "🛒"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.7,
+        "greenRate": "35%",
+        "propertyFee": "5元/㎡/月",
+        "buildingCount": 3,
+        "totalHouses": 2408
+      },
+      "tags": [
+        "学区",
+        "公园旁"
+      ],
+      "createdAt": "2026-06-01T16:08:53.308Z"
+    },
+    {
+      "id": 49,
+      "title": "华润雅苑 2室1厅",
+      "price": 262,
+      "unitPrice": 48819,
+      "district": "番禺",
+      "bizCircle": "洛溪",
+      "community": "华润雅苑",
+      "rooms": 2,
+      "halls": 1,
+      "area": 94,
+      "orientation": "北",
+      "floor": "中层",
+      "totalFloor": 6,
+      "year": 1999,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "拎包入住",
+        "近地铁",
+        "带车位",
+        "学区房",
+        "核心地段"
+      ],
+      "images": [
+        "/images/houses/living-room-1.png",
+        "/images/houses/living-room-2.png",
+        "/images/houses/bedroom-1.png",
+        "/images/houses/bedroom-2.png",
+        "/images/houses/kitchen-1.png",
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png"
+      ],
+      "vrUrl": "https://vr.example.com/house/49",
+      "agent": {
+        "name": "刘涛",
+        "phone": "13235199510",
+        "avatar": "https://i.pravatar.cc/150?u=agent49",
+        "title": "五星经纪人",
+        "company": "贝壳找房",
+        "rating": 4.9
+      },
+      "nearby": [
+        {
+          "type": "school",
+          "name": "洛溪实验学校",
+          "distance": "230m",
+          "icon": "🏫"
+        },
+        {
+          "type": "mall",
+          "name": "洛溪购物中心",
+          "distance": "1507m",
+          "icon": "🛒"
+        },
+        {
+          "type": "park",
+          "name": "洛溪湿地公园",
+          "distance": "434m",
+          "icon": "🌳"
+        },
+        {
+          "type": "hospital",
+          "name": "番禺中医院",
+          "distance": "0.8km",
+          "icon": "🏥"
+        },
+        {
+          "type": "subway",
+          "name": "4号线·洛溪站",
+          "distance": "1119m",
+          "icon": "🚇"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 3.5,
+        "greenRate": "45%",
+        "propertyFee": "2.8元/㎡/月",
+        "buildingCount": 14,
+        "totalHouses": 1311
+      },
+      "tags": [
+        "学区"
+      ],
+      "createdAt": "2026-05-26T16:08:53.308Z"
+    },
+    {
+      "id": 50,
+      "title": "融创名都 3室2厅",
+      "price": 661,
+      "unitPrice": 50748,
+      "district": "海珠",
+      "bizCircle": "广州塔",
+      "community": "融创名都",
+      "rooms": 3,
+      "halls": 2,
+      "area": 90,
+      "orientation": "东北",
+      "floor": "低层",
+      "totalFloor": 30,
+      "year": 2008,
+      "decoration": "精装修",
+      "elevator": true,
+      "highlights": [
+        "拎包入住",
+        "江景房",
+        "南北通透"
+      ],
+      "images": [
+        "/images/houses/bathroom-1.png",
+        "/images/houses/dining-1.png",
+        "/images/houses/study-1.png",
+        "/images/houses/kids-room-1.png",
+        "/images/houses/balcony-1.png",
+        "/images/houses/exterior-1.png"
+      ],
+      "vrUrl": null,
+      "agent": {
+        "name": "赵娜",
+        "phone": "16325630280",
+        "avatar": "https://i.pravatar.cc/150?u=agent50",
+        "title": "资深经纪人",
+        "company": "贝壳找房",
+        "rating": 4.8
+      },
+      "nearby": [
+        {
+          "type": "hospital",
+          "name": "海珠中医院",
+          "distance": "1.7km",
+          "icon": "🏥"
+        },
+        {
+          "type": "mall",
+          "name": "广州塔购物中心",
+          "distance": "1771m",
+          "icon": "🛒"
+        },
+        {
+          "type": "school",
+          "name": "广州塔中学",
+          "distance": "532m",
+          "icon": "🏫"
+        },
+        {
+          "type": "subway",
+          "name": "2号线·广州塔站",
+          "distance": "399m",
+          "icon": "🚇"
+        },
+        {
+          "type": "park",
+          "name": "广州塔湿地公园",
+          "distance": "429m",
+          "icon": "🌳"
+        }
+      ],
+      "communityInfo": {
+        "plotRatio": 4.8,
+        "greenRate": "35%",
+        "propertyFee": "2.3元/㎡/月",
+        "buildingCount": 10,
+        "totalHouses": 1564
+      },
+      "tags": [
+        "医疗配套",
+        "急售"
+      ],
+      "createdAt": "2026-05-23T16:08:53.308Z"
+    }
+  ],
+  "favorites": []
+}
